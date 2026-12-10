@@ -8,7 +8,7 @@ CATEGORIES:Icon Productions
 DESCRIPTION:A sociopathic kidnapper methodically pushes a desperate pair of
   parents to their absolute breaking point.
 DTEND;VALUE=DATE:20070727
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20070727
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -20,7 +20,7 @@ CATEGORIES:Icon Productions
 DESCRIPTION:A sociopathic kidnapper methodically pushes a desperate pair of
   parents to their absolute breaking point.
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261213
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -37,7 +37,7 @@ DESCRIPTION:Set after the events of Continental Drift\, Scrat's epic pursui
  s\, highs and lows\, laughter and adventure while traveling to exotic new 
  lands and locations.
 DTEND;VALUE=DATE:20160623
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20160623
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -54,7 +54,7 @@ DESCRIPTION:Set after the events of Continental Drift\, Scrat's epic pursui
  s\, highs and lows\, laughter and adventure while traveling to exotic new 
  lands and locations.
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261204
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -71,7 +71,7 @@ DESCRIPTION:Set after the events of Continental Drift\, Scrat's epic pursui
  s\, highs and lows\, laughter and adventure while traveling to exotic new 
  lands and locations.
 DTEND;VALUE=DATE:20161011
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20161011
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -85,7 +85,7 @@ DESCRIPTION:In the 23rd century\, inhabitants of a domed city freely experi
  tizens can try for a chance at being "renewed" in a civic ceremony on thei
  r 30th birthday. Escape is the only other option.
 DTEND;VALUE=DATE:19760623
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:19760623
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -99,7 +99,7 @@ DESCRIPTION:In the 23rd century\, inhabitants of a domed city freely experi
  tizens can try for a chance at being "renewed" in a civic ceremony on thei
  r 30th birthday. Escape is the only other option.
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261214
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -113,7 +113,7 @@ DESCRIPTION:In a post-apocalyptic future where an event known as "The Quiet
  disappear\, a convict is sent to search an ocean of blood discovered on a 
  desolate moon\, using a small submarine nicknamed the "Iron Lung".
 DTEND;VALUE=DATE:20260130
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20260130
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -127,7 +127,7 @@ DESCRIPTION:In a post-apocalyptic future where an event known as "The Quiet
  disappear\, a convict is sent to search an ocean of blood discovered on a 
  desolate moon\, using a small submarine nicknamed the "Iron Lung".
 DTEND;VALUE=DATE:20260529
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20260529
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -141,7 +141,7 @@ DESCRIPTION:In a post-apocalyptic future where an event known as "The Quiet
  disappear\, a convict is sent to search an ocean of blood discovered on a 
  desolate moon\, using a small submarine nicknamed the "Iron Lung".
 DTEND;VALUE=DATE:20261206
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261206
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -159,7 +159,7 @@ DESCRIPTION:Nearly two decades after he seized control of the Imperium\, Pa
  in\, Paul must confront the true cost of power and the fate of those he lo
  ves the most.
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -172,7 +172,7 @@ DESCRIPTION:Beloved heroes from three distinct universes are set on a deadl
  y collision course and face an existential threat unlike anything they've 
  ever encountered.
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261216
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -185,7 +185,7 @@ DESCRIPTION:Our heroes have escaped the ever-changing jungles of Jumanji be
  fore\, but this time\, the game comes homeâas Jumanji breaks free of its
   console\, unleashing its chaos into our world.
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261223
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -201,7 +201,7 @@ DESCRIPTION:Fighting crime full-time as Spider-Man in a world that doesn't
  cking new threat to the city and those he loves - a powerful villain no on
  e can even see.
 DTEND;VALUE=DATE:20260729
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20260729
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -217,7 +217,7 @@ DESCRIPTION:Fighting crime full-time as Spider-Man in a world that doesn't
  cking new threat to the city and those he loves - a powerful villain no on
  e can even see.
 DTEND;VALUE=DATE:20261006
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261006
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -232,9 +232,9 @@ DESCRIPTION:Fighting crime full-time as Spider-Man in a world that doesn't
  . But that transformation might also be the only thing that can stop a sho
  cking new threat to the city and those he loves - a powerful villain no on
  e can even see.
-DTEND;VALUE=DATE:20261202
-DTSTAMP:20261209T030502Z
-DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261214
+DTSTAMP:20261210T030502Z
+DTSTART;VALUE=DATE:20261214
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:Spider-Man: Brand New Day (Physical Release)
@@ -247,7 +247,7 @@ DESCRIPTION:Assigned his toughest mission yet\, the Cat must cheer up sibli
  shing boundaries\, this agent of chaos must prove himself or risk losing h
  is magical hat forever.
 DTEND;VALUE=DATE:20261104
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261104
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -261,7 +261,7 @@ DESCRIPTION:Assigned his toughest mission yet\, the Cat must cheer up sibli
  shing boundaries\, this agent of chaos must prove himself or risk losing h
  is magical hat forever.
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261222
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -274,7 +274,7 @@ DESCRIPTION:The life of the Virgin Mary from the Crucifixion (33AD) till he
  r miraculous departure/death (44AD). It also describes the early years of 
  the Christian Church community.
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261218
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -290,7 +290,7 @@ DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
  s former selfâ¦ but also unexpectedly affects his grip on reality\, spira
  ling him down a destructive path of all-consuming revenge.
 DTEND;VALUE=DATE:20261021
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261021
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -306,7 +306,7 @@ DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
  s former selfâ¦ but also unexpectedly affects his grip on reality\, spira
  ling him down a destructive path of all-consuming revenge.
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261208
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -322,7 +322,7 @@ DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
  s former selfâ¦ but also unexpectedly affects his grip on reality\, spira
  ling him down a destructive path of all-consuming revenge.
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20270112
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -334,7 +334,7 @@ CATEGORIES:Constantin Film
 DESCRIPTION:Medical courier Bryan unwittingly finds himself fighting for su
  rvival as one fateful\, horrifying night collapses around him in chaos.
 DTEND;VALUE=DATE:20260916
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20260916
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -346,7 +346,7 @@ CATEGORIES:Constantin Film
 DESCRIPTION:Medical courier Bryan unwittingly finds himself fighting for su
  rvival as one fateful\, horrifying night collapses around him in chaos.
 DTEND;VALUE=DATE:20261103
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261103
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -358,7 +358,7 @@ CATEGORIES:Constantin Film
 DESCRIPTION:Medical courier Bryan unwittingly finds himself fighting for su
  rvival as one fateful\, horrifying night collapses around him in chaos.
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261228
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -371,7 +371,7 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic mission
   to prove he is humanity's savior before the disaster he's unleashed destr
  oys everything.
 DTEND;VALUE=DATE:20260930
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20260930
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -384,7 +384,7 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic mission
   to prove he is humanity's savior before the disaster he's unleashed destr
  oys everything.
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -399,7 +399,7 @@ DESCRIPTION:Inside the colorful world of "It's Buddy!"\, a group of childre
  y is not pleased and cracks begin to appear in this seemingly perfect worl
  d.
 DTEND;VALUE=DATE:20260828
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20260828
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -414,7 +414,7 @@ DESCRIPTION:Inside the colorful world of "It's Buddy!"\, a group of childre
  y is not pleased and cracks begin to appear in this seemingly perfect worl
  d.
 DTEND;VALUE=DATE:20261013
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261013
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -429,7 +429,7 @@ DESCRIPTION:Inside the colorful world of "It's Buddy!"\, a group of childre
  y is not pleased and cracks begin to appear in this seemingly perfect worl
  d.
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261208
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -441,7 +441,7 @@ CATEGORIES:Di Novi Pictures
 DESCRIPTION:The Owens sisters must confront the dark curse that threatens t
  o unravel their family once and for all.
 DTEND;VALUE=DATE:20260909
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20260909
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -453,7 +453,7 @@ CATEGORIES:Di Novi Pictures
 DESCRIPTION:The Owens sisters must confront the dark curse that threatens t
  o unravel their family once and for all.
 DTEND;VALUE=DATE:20261013
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261013
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -465,7 +465,7 @@ CATEGORIES:Di Novi Pictures
 DESCRIPTION:The Owens sisters must confront the dark curse that threatens t
  o unravel their family once and for all.
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261205
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -477,7 +477,7 @@ CATEGORIES:Focus Features
 DESCRIPTION:A charming\, witty\, and deeply relatable story of love and sis
  terhood.
 DTEND;VALUE=DATE:20260923
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20260923
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -489,7 +489,7 @@ CATEGORIES:Focus Features
 DESCRIPTION:A charming\, witty\, and deeply relatable story of love and sis
  terhood.
 DTEND;VALUE=DATE:20261026
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261026
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -501,7 +501,7 @@ CATEGORIES:Focus Features
 DESCRIPTION:A charming\, witty\, and deeply relatable story of love and sis
  terhood.
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -515,7 +515,7 @@ DESCRIPTION:Prue and her classmate Curtis are drawn into a magical forest f
   as they embark on a desperate quest to rescue Prue's abducted baby brothe
  r from a murder of crows led by a mysterious woman named Alexandra.
 DTEND;VALUE=DATE:20261022
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261022
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -529,7 +529,7 @@ DESCRIPTION:Prue and her classmate Curtis are drawn into a magical forest f
   as they embark on a desperate quest to rescue Prue's abducted baby brothe
  r from a murder of crows led by a mysterious woman named Alexandra.
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261208
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -543,7 +543,7 @@ DESCRIPTION:Prue and her classmate Curtis are drawn into a magical forest f
   as they embark on a desperate quest to rescue Prue's abducted baby brothe
  r from a murder of crows led by a mysterious woman named Alexandra.
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20270112
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -556,7 +556,7 @@ DESCRIPTION:Young Bela forms a relationship with a sinister entity in her h
  ome that looks uncannily like her own mother\, drawing her into a terrifyi
  ng and increasingly dark world.
 DTEND;VALUE=DATE:20261007
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261007
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -569,7 +569,7 @@ DESCRIPTION:Young Bela forms a relationship with a sinister entity in her h
  ome that looks uncannily like her own mother\, drawing her into a terrifyi
  ng and increasingly dark world.
 DTEND;VALUE=DATE:20261110
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261110
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -582,7 +582,7 @@ DESCRIPTION:Young Bela forms a relationship with a sinister entity in her h
  ome that looks uncannily like her own mother\, drawing her into a terrifyi
  ng and increasingly dark world.
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -597,7 +597,7 @@ DESCRIPTION:A crew of social media-savvy bank robbers broadcasts their dari
  he unlikely duo closing in\, the crime ring pushes past their limits\, put
  ting everything on the line for their most ambitious heist yet.
 DTEND;VALUE=DATE:20261111
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261111
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -612,7 +612,7 @@ DESCRIPTION:A crew of social media-savvy bank robbers broadcasts their dari
  he unlikely duo closing in\, the crime ring pushes past their limits\, put
  ting everything on the line for their most ambitious heist yet.
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261208
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -624,7 +624,7 @@ CATEGORIES:Rovio Animation
 DESCRIPTION:Red faces his greatest challenge yetâsurviving fatherhoodâ¦ 
  while saving the world.
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261223
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -639,7 +639,7 @@ DESCRIPTION:Eight years after the events of Once Upon a Time in... Hollywoo
  led in a dangerous web of secrets\, crimes and betrayals that will test ev
  erything he knows about loyalty and survival.
 DTEND;VALUE=DATE:20261125
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261125
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -654,28 +654,12 @@ DESCRIPTION:Eight years after the events of Once Upon a Time in... Hollywoo
  led in a dangerous web of secrets\, crimes and betrayals that will test ev
  erything he knows about loyalty and survival.
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261223
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (Digital Release)
 UID:Radarr_movie_12601_digital
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Grey Matter Productions
-DESCRIPTION:When Santa's iconic red bag is stolen by a rogue elf with a gru
- dge\, Christmas is suddenly at risk. With his biggest night of the year fa
- st-approaching\, Santa recruits a thief from his 'Naughty List' who quickl
- y assembles a crew of criminally skilled misfits - with a little help from
-  elves and reindeer - to pull off the most unexpected heist of their lives
- .
-DTEND;VALUE=DATE:20261202
-DTSTAMP:20261209T030502Z
-DTSTART;VALUE=DATE:20261202
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:The Man with the Bag (Digital Release)
-UID:Radarr_movie_13008_digital
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Forged Films
@@ -686,7 +670,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
  saster\, escalating through human conflict into a tragedy of cosmic propor
  tions.
 DTEND;VALUE=DATE:20260715
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20260715
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -702,7 +686,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
  saster\, escalating through human conflict into a tragedy of cosmic propor
  tions.
 DTEND;VALUE=DATE:20261013
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261013
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -718,7 +702,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chie
  saster\, escalating through human conflict into a tragedy of cosmic propor
  tions.
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261209
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -731,7 +715,7 @@ DESCRIPTION:After a magical Christmas ornament brings her a string of misfo
  rtunes\, a corporate attorney teams up with a gift shop clerk to track it 
  down across Chicago before Christmas Day.
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261204
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -745,7 +729,7 @@ DESCRIPTION:In 1895\, Elizabeth meets Michael\, a teen trespasser at Biltmo
  pulls her to the present. She must return home before being found and befo
  re love alters her destiny.
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261205
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -759,7 +743,7 @@ DESCRIPTION:Three years after a disastrous marriage\, Amanda unexpectedly g
  ysterious traveler claiming to be her guardian angel pushes them to confro
  nt their past.
 DTEND;VALUE=DATE:20261206
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261206
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -775,7 +759,7 @@ DESCRIPTION:Emily Church joins her sister Zoe and Zoeâs longtime boyfrien
  âs festive celebrations\, unexpected feelings begin to challenge what th
  ey both thought they knew about love\, family and Christmas.
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261212
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -798,7 +782,7 @@ DESCRIPTION:Before they can embark on their luxurious Hawaiian holiday\, up
  ry of who Birdie is becomes clearer and the much-awaited parts arrive\, al
  lowing Joseph and Annie to finally make their Hawaiian getaway\,
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261213
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -822,7 +806,7 @@ DESCRIPTION:Mari is a fiercely intelligent music historian who manages to g
  \, who inherited her grandmotherâs musical talent\, for Christmas\, and 
  Julian is determined to bring it back home.
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261218
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -845,7 +829,7 @@ DESCRIPTION:Billie is a workaholic realtor who heads home for Christmas but
  at she wants. When the mysterious Mrs. C leaves her cabin for Billie and H
  utch to breathe new life into\, her answer may come sooner than expected.
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261219
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -868,7 +852,7 @@ DESCRIPTION:Susie has checked out on dating while Alec is a hopeless romant
  leaf in pursuing romance while Alec discovers love can walk into your life
   when you least expect it.
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261220
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -881,7 +865,7 @@ DESCRIPTION:A star rises over Bethlehem as Christ is born. But when Herod o
  rders the slaughter of the innocents\, Mary and Joseph must protect the ch
  ild promised to save the world.
 DTEND;VALUE=DATE:20261203
-DTSTAMP:20261209T030502Z
+DTSTAMP:20261210T030502Z
 DTSTART;VALUE=DATE:20261203
 SEQUENCE:0
 STATUS:CONFIRMED
