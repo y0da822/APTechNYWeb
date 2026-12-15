@@ -4,109 +4,13 @@ PRODID:-//github.com/ical-org/ical.net//NONSGML ical.net 4.0//EN
 VERSION:2.0
 X-WR-CALNAME:Sonarr TV Schedule
 BEGIN:VEVENT
-CATEGORIES:Prime Video
-DESCRIPTION:After a brutal scourging\, the Romans force Jesusâand a reluct
- ant Simon of Cyreneâto carry the cross.
-DTEND:20261206T090000Z
-DTSTAMP:20261214T030503Z
-DTSTART:20261206T080000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:The Chosen - 6x06 - 7:00am - 8:30am
-UID:NzbDrone_episode_72993
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:CBS
-DESCRIPTION:Charged with protecting an extradited foreign president accuse
- d of working with a powerful drug cartel\, the Marshals are thrown into a
-  desperate manhunt when a hitman is sent to silence the key witness in th
- e high-profile federal trial. As Kayce and the team race to keep the witn
- ess alive\, they find themselves caught between a foreign political consp
- iracy\, a deadly cartel and an enemy who always seems one step ahead.
-DTEND:20261207T014300Z
-DTSTAMP:20261214T030503Z
-DTSTART:20261207T010000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Marshals - 2x09 - Off the Rails
-UID:NzbDrone_episode_81979
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:FOX
-DESCRIPTION:Bart and Milhouse crash a bar mitzvah in tuxes and discover th
- at no adult can resist a kid in formalwear. After Marge creates finger pu
- ppet shows for Maggie\, Homer posts them online and believes she can beco
- me a major performer for babies. This leads to an invitation to a baby en
- tertainment festival in Texas.
-DTEND:20261207T012400Z
-DTSTAMP:20261214T030503Z
-DTSTART:20261207T010000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:The Simpsons - 38x10 - Don't Marge with Texas
-UID:NzbDrone_episode_82661
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Paramount+ with Showtime
-DESCRIPTION:Dexter plays a dangerous game with the New York Ripper while H
- arrison finds himself pulled deeper into a dangerous assignment. As fear 
- spreads across the city\, the Five Borough Killer strikes again and raise
- s the stakes for everyone.
-DTEND:20261207T015400Z
-DTSTAMP:20261214T030503Z
-DTSTART:20261207T010000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Dexter: Resurrection - 2x06 - Panic Attack
-UID:NzbDrone_episode_82922
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Paramount+ with Showtime
-DESCRIPTION:Ate already? Good\, because the official '96 Yellowjackets mem
- orial service is now in session.
-DTEND:20261207T025700Z
-DTSTAMP:20261214T030503Z
-DTSTART:20261207T020000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Yellowjackets - 4x03 - She's Made of Iron\, Sir
-UID:NzbDrone_episode_74006
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:CBS
-DESCRIPTION:When a corporate wilderness retreat takes a dangerous turn in 
- the Sierra Nevada Mountains\, Colter reunites with search-and-rescue expe
- rt Roger McLaren to search for the missing employees. Meanwhile\, Reenie 
- reconnects with her estranged sister Charlotte and confronts lingering qu
- estions about Adam.
-DTEND:20261207T024200Z
-DTSTAMP:20261214T030503Z
-DTSTART:20261207T020000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Tracker (2024) - 4x09 - The Retreat
-UID:NzbDrone_episode_82688
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:HBO
-DESCRIPTION:Bertha and Larry take charge of George's business troubles\, M
- arian weighs her options\, and Peggy meets William's Newport friends.
-DTEND:20261207T025500Z
-DTSTAMP:20261214T030503Z
-DTSTART:20261207T020000Z
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:The Gilded Age - 4x06 - The Talk of the Town
-UID:NzbDrone_episode_82836
-END:VEVENT
-BEGIN:VEVENT
 CATEGORIES:CBS
 DESCRIPTION:When an IRS Criminal Investigation agent is executed\, Maggie 
  and OA work to repair their strained partnership on a trip upstate to joi
  n the task force investigating a small-town church leader with a lengthy 
  rap sheet.
 DTEND:20261208T014200Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261208T010000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -120,7 +24,7 @@ DESCRIPTION:Our trio is forced to reckon with the fact that Cinda Canning
  eparted â London â the trio look for evidence whilst meeting an eccentric
   cast of residents in a whole new buildingâ¦
 DTEND:20261208T053500Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261208T050000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -133,7 +37,7 @@ DESCRIPTION:Burnham rallies the south for war as Rick and Tish face judgme
  nt. When Jeffâs promised army fails to arrive\, he must find another way 
  to stop an overwhelming force.
 DTEND:20261208T054000Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261208T050000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -148,7 +52,7 @@ DESCRIPTION:After a disturbing discovery and a disastrous prison visit\, t
  verything they thought they knew about the caseâ¦ and realize they may not
   be the only ones searching for answers.
 DTEND:20261208T061000Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261208T053500Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -158,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Canale 5
 DTEND:20261208T215200Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261208T210000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -168,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Canale 5
 DTEND:20261208T224400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261208T215200Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -181,7 +85,7 @@ DESCRIPTION:After a U.S. operative is taken hostage\, Director DiNozzo goe
  s back through the case file\, questioning whether he made the right call
  \, but the case isnât quite as closed as it looks.
 DTEND:20261209T014500Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261209T010000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -195,7 +99,7 @@ DESCRIPTION:When a financial consultant to the Navy is found dead after a
  st who shot her. Meanwhile\, Addy pushes Wyatt to go out with a girl he m
  et on the job.
 DTEND:20261209T024200Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261209T020000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -208,7 +112,7 @@ DESCRIPTION:In the present\, Gibbs reunites with close ally Tobias Fornell
   on a timely mission. In 1993\, a dead lieutenant and stolen GPS at a Nav
  y munitions bunker spur Lala to reconnect with a former flame.
 DTEND:20261209T034300Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261209T030000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -221,7 +125,7 @@ DESCRIPTION:Over Christmas\, J.D. and Dr. Cox work together on a tricky ca
  se. Meanwhile\, Elliot manages an ER overflowing with patients and a surp
  rising amount of holiday cheer.
 DTEND:20261210T012100Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261210T010000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -234,7 +138,7 @@ DESCRIPTION:Archer helps a neglected vet. Goodwin enlists the expertise of
   a familiar face when a young patient's medical condition rapidly deterio
  rates. An unexpected event puts life-saving care in jeopardy.
 DTEND:20261210T014400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261210T010000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -248,7 +152,7 @@ DESCRIPTION:After a local church suffers a devastating fire right before C
   to do with it. Firehouse 51 looks to help them save their annual banquet
  .
 DTEND:20261210T024200Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261210T020000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -260,7 +164,7 @@ CATEGORIES:NBC
 DESCRIPTION:An investigation leaves Ruzek feeling nostalgic during the fir
  st holiday season since the passing of his father.
 DTEND:20261210T034100Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261210T030000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -273,7 +177,7 @@ DESCRIPTION:Dwight corners Governor Clark before heading to New York to co
  nfront Quiet Ray. Meanwhile\, Bevilaqua feeds both sides\, triggering a d
  eadly showdown.
 DTEND:20261211T084000Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261211T080000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -287,7 +191,7 @@ DESCRIPTION:Mickey investigates a violent assault that rattles the communi
  aten to derail the case\, and Cassidy is forced to confront a dangerous c
  hapter from her past.
 DTEND:20261212T014300Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261212T010000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -300,7 +204,7 @@ DESCRIPTION:During preparations for Passover\, Moses and his brother-in-la
  w investigate a mysterious death in the camp. Miriam struggles to manage 
  the superstitious Women's Council.
 DTEND:20261212T013600Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261212T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -313,7 +217,7 @@ DESCRIPTION:While Station 42 races to save a man buried in a frozen indust
  rial accident\, Sharon finds herself trapped in a desperate life-or-death
   situation that threatens to expose a dangerous secret.
 DTEND:20261212T024300Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261212T020000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -325,8 +229,8 @@ CATEGORIES:Fox Nation
 DESCRIPTION:A man searching for the most powerful master leads a life of s
  ervice to a lord\, a king and even the devil before finding his purpose i
  n serving Christ.
-DTEND:20261213T054800Z
-DTSTAMP:20261214T030503Z
+DTEND:20261213T054700Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261213T050000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -341,7 +245,7 @@ DESCRIPTION:In the far-distant future (or maybe it's the past? -- it doesn
   and Lisa engage in a life-or-death battle to determine who will be Homer
  's heir.
 DTEND:20261214T012400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261214T010000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -354,7 +258,7 @@ DESCRIPTION:Dexter inserts himself into the hunt for the Five Borough Kill
  er\, sparking a treacherous game of cat and mouse\; Harrison helps Fiona 
  navigate a personal crisis that threatens to reshape her future.
 DTEND:20261214T015400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261214T010000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -368,7 +272,7 @@ DESCRIPTION:You better bring your a-game tonight\, because DJ Nietzsche is
  isty attends a dinner party\, and Natalie tries walking a straighter edge
  .
 DTEND:20261214T025700Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261214T020000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -380,7 +284,7 @@ CATEGORIES:HBO
 DESCRIPTION:Bertha and Larry orchestrate a risky plan\, Peggy grapples wit
  h her future with William\, and Marian agonizes over her decision.
 DTEND:20261214T025500Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261214T020000Z
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -394,7 +298,7 @@ DESCRIPTION:Before Maggie and OA return to the city\, they are called in t
  and. Upon the discovery of another victim\, Maggie and OA are drawn deep 
  into a web of corruption and danger.
 DTEND:20261215T014200Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261215T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -404,7 +308,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Hulu
 DTEND:20261215T053500Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261215T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -417,7 +321,7 @@ DESCRIPTION:Jeffâs nonlethal attack creates one last chance to stop the wa
  r. As Burnham regains control\, the Homesteadâs allies enter his camp una
  rmed and risk everything on truth\, faith\, and peace.
 DTEND:20261215T054000Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261215T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -427,7 +331,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Hulu
 DTEND:20261215T061000Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261215T053500Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -436,28 +340,14 @@ UID:NzbDrone_episode_82565
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:CBS
-DESCRIPTION:The Ricardos sell their old washing machine to the Mertzes for
-  $35. When it breaks down the next day\, the Mertzes want out of the deal
- . A tug-of-war ensues\, however\, when the Mertzes want the machine back 
- after a repairman offers them $50 for it.
-DTEND:20261217T053100Z
-DTSTAMP:20261214T030503Z
-DTSTART:20261217T050000Z
-SEQUENCE:0
-STATUS:TENTATIVE
-SUMMARY:I Love Lucy - 0x655 - Never Do Business with Friends (Colorized)
-UID:NzbDrone_episode_83461
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:CBS
 DESCRIPTION:In a Entertainment Tonight special\, it brings together exclus
  ive footage from the ET Vault\, memorable moments and new interviews with
   Carol Burnett\, Paul W. Downs\, Lucia Aniello\, Andy Garcia\, Carrie Pre
  ston\, Amy Poehler and more to celebrate the beloved series that continue
  s to make audiences laugh 75 years later.
-DTEND:20261217T060200Z
-DTSTAMP:20261214T030503Z
-DTSTART:20261217T053100Z
+DTEND:20261217T053100Z
+DTSTAMP:20261215T030502Z
+DTSTART:20261217T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
 SUMMARY:I Love Lucy - 0x656 - I Love Lucy: 75 Years of Laughter
@@ -469,7 +359,7 @@ DESCRIPTION:The tribes finally depart from Mount Sinai\, but Moses struggl
  es to keep the people motivated in the endless sand. Miriam and Zipporah'
  s fractured relationship creates division among the women.
 DTEND:20261218T013600Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261218T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -481,7 +371,7 @@ CATEGORIES:Paramount+
 DESCRIPTION:Dwight's empire is on the brink - but a brutal double-cross sh
  ifts the balance of power\, forcing him towards a dangerous new throne.
 DTEND:20261218T084000Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261218T080000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -495,7 +385,7 @@ DESCRIPTION:When a domestic abuse survivor becomes the prime suspect in a
  nflicting loyalties as Cassidy fights to ensure the investigation reveals
   the truth.
 DTEND:20261219T014300Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261219T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -508,7 +398,7 @@ DESCRIPTION:When a dangerous ultimatum threatens Sharon and everything Sta
  tion 42 stands for\, Bode and Manny face an impossible choice that puts t
  he future of Edgewater on the line.
 DTEND:20261219T024300Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261219T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -520,8 +410,8 @@ CATEGORIES:Fox Nation
 DESCRIPTION:An encounter with a blinding light on the road to Damascus cha
  nges the course of the life of Saul\, a fierce persecutor of Christians. 
  He goes on to spread Christ's message across the ancient world.
-DTEND:20261220T054800Z
-DTSTAMP:20261214T030503Z
+DTEND:20261220T054700Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261220T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -535,7 +425,7 @@ DESCRIPTION:Fresh out of jail and down on his luck\, Fat Tony goes legit a
   in Springfield. But will he take his new position seriously\, or go "mob
  " with power?
 DTEND:20261221T012400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261221T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -544,8 +434,11 @@ UID:NzbDrone_episode_82663
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:Dexter Morgan is caught between two killers: a notorious murde
+ rer and one who is terrorizing New York in unexpected ways\; meanwhile\, 
+ he is grappling with a midlife crisis.
 DTEND:20261221T015400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261221T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -559,7 +452,7 @@ DESCRIPTION:The Yellowjackets return to high school and learn to put the '
   making friends and winning hearts while Geraldine comes along for a ride
   to re-up on the connect.
 DTEND:20261221T025700Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261221T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -569,7 +462,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:HBO
 DTEND:20261221T025500Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261221T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -579,7 +472,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Hulu
 DTEND:20261222T053500Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261222T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -589,7 +482,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Netflix
 DTEND:20261224T083200Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261224T080000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -597,12 +490,111 @@ SUMMARY:Emily in Paris - 6x01 - TBA
 UID:NzbDrone_episode_81907
 END:VEVENT
 BEGIN:VEVENT
+CATEGORIES:Netflix
+DESCRIPTION:TBA
+DTEND:20261224T083200Z
+DTSTAMP:20261215T030502Z
+DTSTART:20261224T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Emily in Paris - 6x02 - TBA
+UID:NzbDrone_episode_83467
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DESCRIPTION:TBA
+DTEND:20261224T083200Z
+DTSTAMP:20261215T030502Z
+DTSTART:20261224T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Emily in Paris - 6x03 - TBA
+UID:NzbDrone_episode_83468
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DESCRIPTION:TBA
+DTEND:20261224T083200Z
+DTSTAMP:20261215T030502Z
+DTSTART:20261224T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Emily in Paris - 6x04 - TBA
+UID:NzbDrone_episode_83469
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DESCRIPTION:TBA
+DTEND:20261224T083200Z
+DTSTAMP:20261215T030502Z
+DTSTART:20261224T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Emily in Paris - 6x05 - TBA
+UID:NzbDrone_episode_83470
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DESCRIPTION:TBA
+DTEND:20261224T083200Z
+DTSTAMP:20261215T030502Z
+DTSTART:20261224T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Emily in Paris - 6x06 - TBA
+UID:NzbDrone_episode_83471
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DESCRIPTION:TBA
+DTEND:20261224T083200Z
+DTSTAMP:20261215T030502Z
+DTSTART:20261224T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Emily in Paris - 6x07 - TBA
+UID:NzbDrone_episode_83472
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DESCRIPTION:TBA
+DTEND:20261224T083200Z
+DTSTAMP:20261215T030502Z
+DTSTART:20261224T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Emily in Paris - 6x08 - TBA
+UID:NzbDrone_episode_83473
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DESCRIPTION:TBA
+DTEND:20261224T083200Z
+DTSTAMP:20261215T030502Z
+DTSTART:20261224T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Emily in Paris - 6x09 - TBA
+UID:NzbDrone_episode_83474
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DESCRIPTION:TBA
+DTEND:20261224T083200Z
+DTSTAMP:20261215T030502Z
+DTSTART:20261224T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Emily in Paris - 6x10 - TBA
+UID:NzbDrone_episode_83475
+END:VEVENT
+BEGIN:VEVENT
 CATEGORIES:Angel
 DESCRIPTION:After a divine fire destroys part of the camp\, Aaron organize
  s a volunteer fire brigade to vanquish future fires. Miriam launches a ca
  mpaign against Zipporah for leadership of the women.
 DTEND:20261225T013600Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261225T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -615,7 +607,7 @@ DESCRIPTION:One school. One scam. And one principal way over his head. Hom
  er Simpson brings you the needlessly convoluted story of... LOCK\, STOCK 
  AND ONE STUPID NARRATOR!
 DTEND:20261228T012400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261228T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -625,7 +617,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Paramount+ with Showtime
 DTEND:20261228T015400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261228T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -635,7 +627,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Paramount+ with Showtime
 DTEND:20261228T025700Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261228T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -645,7 +637,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Hulu
 DTEND:20261229T053500Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20261229T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -658,7 +650,7 @@ DESCRIPTION:Moses loses his temper when the people of the camp begin waili
  ng for the food they had in Egypt. Chisisi reunites with his Egyptian fam
  ily while Aaron attempts to mediate between Miriam and Zipporah.
 DTEND:20270101T013600Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270101T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -668,7 +660,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:FOX
 DTEND:20270104T012400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270104T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -678,7 +670,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Paramount+ with Showtime
 DTEND:20270104T015400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270104T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -688,7 +680,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:FOX
 DTEND:20270104T014800Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270104T012400Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -698,7 +690,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Paramount+ with Showtime
 DTEND:20270104T025700Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270104T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -708,7 +700,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Hulu
 DTEND:20270105T053500Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270105T050000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -718,7 +710,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ABC (US)
 DTEND:20270106T024400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270106T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -728,7 +720,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ABC (US)
 DTEND:20270107T012100Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270107T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -737,18 +729,22 @@ UID:NzbDrone_episode_81896
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:NBC
+DESCRIPTION:A patient's faith keeps her going while Wu has doubts\; Frost 
+ and Rhodes go the distance for their heart patient\; Hannah and Archer ma
+ ke a decision.
 DTEND:20270107T014400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270107T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
-SUMMARY:Chicago Med - 12x09 - But the Very Next Day\, You Gave It Away (2)
+SUMMARY:Chicago Med - 12x09 - ...But the Very Next Day\, You Gave It Away 
+ (2)
 UID:NzbDrone_episode_82844
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ABC (US)
 DTEND:20270107T014200Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270107T012100Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -758,7 +754,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ABC (US)
 DTEND:20270107T024400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270107T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -768,7 +764,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:FOX
 DTEND:20270107T020000Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270107T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -777,8 +773,11 @@ UID:NzbDrone_episode_82627
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:NBC
+DESCRIPTION:Firehouse 51 is tapped to trial a new "smart" firefighting pro
+ gram when a call involving a city bus points to some suspicion about its 
+ driver\; new romances heat up\; Burke opens up to Vasquez.
 DTEND:20270107T024200Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270107T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -787,8 +786,10 @@ UID:NzbDrone_episode_82949
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:NBC
+DESCRIPTION:The cat-and-mouse game between Voight and Calvin Booker intens
+ ifies\; Charlie Boyden completes his audit report.
 DTEND:20270107T034100Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270107T030000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -797,18 +798,22 @@ UID:NzbDrone_episode_82929
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:NBC
+DESCRIPTION:When a young girl's disappearance bears an unsettling similari
+ ty to a case from Calvino's past\, he returns to his old precinct and unc
+ overs troubling questions about an investigation he thought had long been
+  put to rest.
 DTEND:20270108T014500Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270108T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
-SUMMARY:Law & Order - 26x08 - Fallen Angel
+SUMMARY:Law & Order - 26x08 - Original Sin
 UID:NzbDrone_episode_83127
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ABC (US)
 DTEND:20270108T024300Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270108T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -818,7 +823,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ABC (US)
 DTEND:20270108T024300Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270108T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -827,18 +832,22 @@ UID:NzbDrone_episode_82931
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:NBC
+DESCRIPTION:When a sex worker is brutally assaulted by a client\, the squa
+ d struggles to break through their suspect's airtight alibi\; as Benson g
+ rows concerned for another woman's safety\, she seeks help from an old fr
+ iend.
 DTEND:20270108T024400Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270108T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
-SUMMARY:Law & Order: Special Victims Unit - 28x08 - Goon
+SUMMARY:Law & Order: Special Victims Unit - 28x08 - Escapade
 UID:NzbDrone_episode_82943
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:HBO Max
 DTEND:20270108T024800Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270108T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -848,7 +857,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:CBS
 DTEND:20270109T014300Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270109T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -858,7 +867,7 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Angel
 DTEND:20270109T013600Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270109T010000Z
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -868,11 +877,21 @@ END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:CBS
 DTEND:20270109T024300Z
-DTSTAMP:20261214T030503Z
+DTSTAMP:20261215T030502Z
 DTSTART:20270109T020000Z
 SEQUENCE:0
 STATUS:TENTATIVE
 SUMMARY:Fire Country - 5x09 - A Cautionary Tale
 UID:NzbDrone_episode_82828
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DTEND:20270111T025700Z
+DTSTAMP:20261215T030502Z
+DTSTART:20270111T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x08 - TBA
+UID:NzbDrone_episode_82576
 END:VEVENT
 END:VCALENDAR
