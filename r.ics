@@ -10,7 +10,7 @@ DESCRIPTION:On his way to be executed\, the vehicle containing notorious se
  him into a snow covered mutant and unleashing him on the unsuspecting town
   of Snomonton.
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261221
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -24,12 +24,40 @@ DESCRIPTION:On his way to be executed\, the vehicle containing notorious se
  him into a snow covered mutant and unleashing him on the unsuspecting town
   of Snomonton.
 DTEND;VALUE=DATE:19971118
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:19971118
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:Jack Frost (Physical Release)
 UID:Radarr_movie_1483_physical
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount Pictures
+DESCRIPTION:Frank Drebin is persuaded out of retirement to go undercover in
+  a state prison. There he has to find out what top terrorist\, Rocco\, has
+  planned for when he escapes. Adding to his problems\, Frank's wife\, Jane
+ \, is desperate for a baby.
+DTEND;VALUE=DATE:19940318
+DTSTAMP:20261225T030502Z
+DTSTART;VALUE=DATE:19940318
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Naked Gun 33â: The Final Insult (Theatrical Release)
+UID:Radarr_movie_1929_cinemas
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount Pictures
+DESCRIPTION:Frank Drebin is persuaded out of retirement to go undercover in
+  a state prison. There he has to find out what top terrorist\, Rocco\, has
+  planned for when he escapes. Adding to his problems\, Frank's wife\, Jane
+ \, is desperate for a baby.
+DTEND;VALUE=DATE:20261223
+DTSTAMP:20261225T030502Z
+DTSTART;VALUE=DATE:20261223
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Naked Gun 33â: The Final Insult (Digital Release)
+UID:Radarr_movie_1929_digital
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Stratus Film Co.
@@ -40,7 +68,7 @@ DESCRIPTION:The life of Danny Wright\, a salesman forever on the road\, vee
  er\, as Wright is suddenly thrust into a far-from-mundane existence that h
  e takes to surprisingly well â¦ once he gets acclimated to it.
 DTEND;VALUE=DATE:20050512
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20050512
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -56,7 +84,7 @@ DESCRIPTION:The life of Danny Wright\, a salesman forever on the road\, vee
  er\, as Wright is suddenly thrust into a far-from-mundane existence that h
  e takes to surprisingly well â¦ once he gets acclimated to it.
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261221
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -69,7 +97,7 @@ DESCRIPTION:Our heroes have escaped the ever-changing jungles of Jumanji be
  fore\, but this time\, the game comes homeâas Jumanji breaks free of its
   console\, unleashing its chaos into our world.
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261223
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -82,7 +110,7 @@ DESCRIPTION:Return to the world of Panem 24 years before Katniss Everdeen v
  olunteers in her sister's place\, commencing on the morning of the reaping
   of the 50th Hunger Games\, also known as the Second Quarter Quell.
 DTEND;VALUE=DATE:20261118
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261118
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -94,9 +122,9 @@ CATEGORIES:Lionsgate
 DESCRIPTION:Return to the world of Panem 24 years before Katniss Everdeen v
  olunteers in her sister's place\, commencing on the morning of the reaping
   of the 50th Hunger Games\, also known as the Second Quarter Quell.
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261224T030503Z
-DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261225T030502Z
+DTSTART;VALUE=DATE:20261228
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:The Hunger Games: Sunrise on the Reaping (Digital Release)
@@ -109,7 +137,7 @@ DESCRIPTION:Assigned his toughest mission yet\, the Cat must cheer up sibli
  shing boundaries\, this agent of chaos must prove himself or risk losing h
  is magical hat forever.
 DTEND;VALUE=DATE:20261104
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261104
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -122,9 +150,9 @@ DESCRIPTION:Assigned his toughest mission yet\, the Cat must cheer up sibli
  ngs Gabby and Sebastian as they adjust to life in a new town. Known for pu
  shing boundaries\, this agent of chaos must prove himself or risk losing h
  is magical hat forever.
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261224T030503Z
-DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20261225T030502Z
+DTSTART;VALUE=DATE:20261220
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:The Cat in the Hat (Digital Release)
@@ -136,7 +164,7 @@ DESCRIPTION:The life of the Virgin Mary from the Crucifixion (33AD) till he
  r miraculous departure/death (44AD). It also describes the early years of 
  the Christian Church community.
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261218
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -152,7 +180,7 @@ DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
  s former selfâ¦ but also unexpectedly affects his grip on reality\, spira
  ling him down a destructive path of all-consuming revenge.
 DTEND;VALUE=DATE:20261021
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261021
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -168,7 +196,7 @@ DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
  s former selfâ¦ but also unexpectedly affects his grip on reality\, spira
  ling him down a destructive path of all-consuming revenge.
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261208
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -184,12 +212,42 @@ DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
  s former selfâ¦ but also unexpectedly affects his grip on reality\, spira
  ling him down a destructive path of all-consuming revenge.
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20270112
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:Clayface (Physical Release)
 UID:Radarr_movie_12403_physical
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Skydance Animation
+DESCRIPTION:A small woodland creature and a majestic bird\, two natural swo
+ rn enemies of the Valley\, magically trade places and set off on an advent
+ ure of a lifetime to switch back. Their journey soon uncovers a greater th
+ reatâone that could endanger not only their species\, but the entire val
+ ley they call home.
+DTEND;VALUE=DATE:20270121
+DTSTAMP:20261225T030502Z
+DTSTART;VALUE=DATE:20270121
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Swapped (Theatrical Release)
+UID:Radarr_movie_12615_cinemas
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Skydance Animation
+DESCRIPTION:A small woodland creature and a majestic bird\, two natural swo
+ rn enemies of the Valley\, magically trade places and set off on an advent
+ ure of a lifetime to switch back. Their journey soon uncovers a greater th
+ reatâone that could endanger not only their species\, but the entire val
+ ley they call home.
+DTEND;VALUE=DATE:20260430
+DTSTAMP:20261225T030502Z
+DTSTART;VALUE=DATE:20260430
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Swapped (Digital Release)
+UID:Radarr_movie_12615_digital
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Working Title
@@ -198,7 +256,7 @@ DESCRIPTION:In the tense 72 hours before D-Day\, and the fate of the free w
  es Stagg face an impossible choiceâlaunch the largest and most dangerous
   seaborne invasion in history or risk losing the war altogether.
 DTEND;VALUE=DATE:20260528
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20260528
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -212,7 +270,7 @@ DESCRIPTION:In the tense 72 hours before D-Day\, and the fate of the free w
  es Stagg face an impossible choiceâlaunch the largest and most dangerous
   seaborne invasion in history or risk losing the war altogether.
 DTEND;VALUE=DATE:20260616
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20260616
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -226,7 +284,7 @@ DESCRIPTION:In the tense 72 hours before D-Day\, and the fate of the free w
  es Stagg face an impossible choiceâlaunch the largest and most dangerous
   seaborne invasion in history or risk losing the war altogether.
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20270109
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -238,7 +296,7 @@ CATEGORIES:Constantin Film
 DESCRIPTION:Medical courier Bryan unwittingly finds himself fighting for su
  rvival as one fateful\, horrifying night collapses around him in chaos.
 DTEND;VALUE=DATE:20260916
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20260916
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -250,7 +308,7 @@ CATEGORIES:Constantin Film
 DESCRIPTION:Medical courier Bryan unwittingly finds himself fighting for su
  rvival as one fateful\, horrifying night collapses around him in chaos.
 DTEND;VALUE=DATE:20261103
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261103
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -262,7 +320,7 @@ CATEGORIES:Constantin Film
 DESCRIPTION:Medical courier Bryan unwittingly finds himself fighting for su
  rvival as one fateful\, horrifying night collapses around him in chaos.
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261228
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -275,7 +333,7 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic mission
   to prove he is humanity's savior before the disaster he's unleashed destr
  oys everything.
 DTEND;VALUE=DATE:20260930
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20260930
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -288,7 +346,7 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic mission
   to prove he is humanity's savior before the disaster he's unleashed destr
  oys everything.
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -301,12 +359,54 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic mission
   to prove he is humanity's savior before the disaster he's unleashed destr
  oys everything.
 DTEND;VALUE=DATE:20270413
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20270413
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:Digger (Physical Release)
 UID:Radarr_movie_12950_physical
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Columbia Pictures
+DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
+ f Jeff Horwitz\, a Wall Street Journal reporter\, to go on a dangerous jou
+ rney that ends up blowing the whistle on the social network's most guarded
+  secrets.
+DTEND;VALUE=DATE:20261007
+DTSTAMP:20261225T030502Z
+DTSTART;VALUE=DATE:20261007
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:The Social Reckoning (Theatrical Release)
+UID:Radarr_movie_12083_cinemas
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Columbia Pictures
+DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
+ f Jeff Horwitz\, a Wall Street Journal reporter\, to go on a dangerous jou
+ rney that ends up blowing the whistle on the social network's most guarded
+  secrets.
+DTEND;VALUE=DATE:20261124
+DTSTAMP:20261225T030502Z
+DTSTART;VALUE=DATE:20261124
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:The Social Reckoning (Digital Release)
+UID:Radarr_movie_12083_digital
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Columbia Pictures
+DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
+ f Jeff Horwitz\, a Wall Street Journal reporter\, to go on a dangerous jou
+ rney that ends up blowing the whistle on the social network's most guarded
+  secrets.
+DTEND;VALUE=DATE:20270121
+DTSTAMP:20261225T030502Z
+DTSTART;VALUE=DATE:20270121
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:The Social Reckoning (Physical Release)
+UID:Radarr_movie_12083_physical
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:LAIKA
@@ -315,7 +415,7 @@ DESCRIPTION:Prue and her classmate Curtis are drawn into a magical forest f
   as they embark on a desperate quest to rescue Prue's abducted baby brothe
  r from a murder of crows led by a mysterious woman named Alexandra.
 DTEND;VALUE=DATE:20261022
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261022
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -329,7 +429,7 @@ DESCRIPTION:Prue and her classmate Curtis are drawn into a magical forest f
   as they embark on a desperate quest to rescue Prue's abducted baby brothe
  r from a murder of crows led by a mysterious woman named Alexandra.
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261208
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -343,7 +443,7 @@ DESCRIPTION:Prue and her classmate Curtis are drawn into a magical forest f
   as they embark on a desperate quest to rescue Prue's abducted baby brothe
  r from a murder of crows led by a mysterious woman named Alexandra.
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20270112
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -357,7 +457,7 @@ DESCRIPTION:An elderly miser embarks on a supernatural journey after visits
  s Past\, Present\, and Yet to Come force him to confront his past and figh
  t for a second chance at happiness.
 DTEND;VALUE=DATE:20261111
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261111
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -371,7 +471,7 @@ DESCRIPTION:An elderly miser embarks on a supernatural journey after visits
  s Past\, Present\, and Yet to Come force him to confront his past and figh
  t for a second chance at happiness.
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -386,7 +486,7 @@ DESCRIPTION:Henry\, son of Greg and Pam Focker\, aims to marry Olivia\, a s
  \, and her unprecedented rise into his Circle of Trust sparks chaos in the
   family before Jack's 80th birthday party.
 DTEND;VALUE=DATE:20261125
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261125
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -401,7 +501,7 @@ DESCRIPTION:Henry\, son of Greg and Pam Focker\, aims to marry Olivia\, a s
  \, and her unprecedented rise into his Circle of Trust sparks chaos in the
   family before Jack's 80th birthday party.
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -414,7 +514,7 @@ DESCRIPTION:Young Bela forms a relationship with a sinister entity in her h
  ome that looks uncannily like her own mother\, drawing her into a terrifyi
  ng and increasingly dark world.
 DTEND;VALUE=DATE:20261007
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261007
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -427,7 +527,7 @@ DESCRIPTION:Young Bela forms a relationship with a sinister entity in her h
  ome that looks uncannily like her own mother\, drawing her into a terrifyi
  ng and increasingly dark world.
 DTEND;VALUE=DATE:20261110
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261110
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -440,7 +540,7 @@ DESCRIPTION:Young Bela forms a relationship with a sinister entity in her h
  ome that looks uncannily like her own mother\, drawing her into a terrifyi
  ng and increasingly dark world.
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -452,7 +552,7 @@ CATEGORIES:Rovio Animation
 DESCRIPTION:Red faces his greatest challenge yetâsurviving fatherhoodâ¦ 
  while saving the world.
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261223
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -467,7 +567,7 @@ DESCRIPTION:Eight years after the events of Once Upon a Time in... Hollywoo
  led in a dangerous web of secrets\, crimes and betrayals that will test ev
  erything he knows about loyalty and survival.
 DTEND;VALUE=DATE:20261125
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261125
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -482,7 +582,7 @@ DESCRIPTION:Eight years after the events of Once Upon a Time in... Hollywoo
  led in a dangerous web of secrets\, crimes and betrayals that will test ev
  erything he knows about loyalty and survival.
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261223
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -506,7 +606,7 @@ DESCRIPTION:Mari is a fiercely intelligent music historian who manages to g
  \, who inherited her grandmotherâs musical talent\, for Christmas\, and 
  Julian is determined to bring it back home.
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261218
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -519,7 +619,7 @@ DESCRIPTION:When a workaholic realtor returns home for Christmas\, a mischi
  evous dog brings her closer to her high school sweetheart\, prompting her 
  to reconsider her career ambitions.
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261219
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -542,7 +642,7 @@ DESCRIPTION:Susie has checked out on dating while Alec is a hopeless romant
  leaf in pursuing romance while Alec discovers love can walk into your life
   when you least expect it.
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261220
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -556,7 +656,7 @@ DESCRIPTION:A series of loosely connected skits that spoof news programs\,
  n films\, spy films\, mafia films\, and the fear that somebody is watching
   you on the other side of the TV.
 DTEND;VALUE=DATE:19770810
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:19770810
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -570,7 +670,7 @@ DESCRIPTION:A series of loosely connected skits that spoof news programs\,
  n films\, spy films\, mafia films\, and the fear that somebody is watching
   you on the other side of the TV.
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261226
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -585,7 +685,7 @@ DESCRIPTION:Following the death of his father\, Jay Gardiner goes diving of
   hour of oxygen left\, Jay comes to realize that the hard-earned lessons h
  is father imparted may be the key to his escape.
 DTEND;VALUE=DATE:20261014
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261014
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -600,7 +700,7 @@ DESCRIPTION:Following the death of his father\, Jay Gardiner goes diving of
   hour of oxygen left\, Jay comes to realize that the hard-earned lessons h
  is father imparted may be the key to his escape.
 DTEND;VALUE=DATE:20261201
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261201
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -615,7 +715,7 @@ DESCRIPTION:Following the death of his father\, Jay Gardiner goes diving of
   hour of oxygen left\, Jay comes to realize that the hard-earned lessons h
  is father imparted may be the key to his escape.
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20270112
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -628,7 +728,7 @@ DESCRIPTION:In Metropia\, a gigantic city in an alternate future as seen fr
  om 1939\, private eye Raymond Gunn is drawn into a case involving aliens\,
   murder and a multimedia star named Venus Nova.
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261202
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -641,7 +741,7 @@ DESCRIPTION:In Metropia\, a gigantic city in an alternate future as seen fr
  om 1939\, private eye Raymond Gunn is drawn into a case involving aliens\,
   murder and a multimedia star named Venus Nova.
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261218
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -655,7 +755,7 @@ DESCRIPTION:A previously thought lost original version of Joe Dante's 1984
  of VHS tapes. This version features approximately 40 minutes of extra foot
  age that has never seen the light of day until now.
 DTEND;VALUE=DATE:19840608
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:19840608
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -669,7 +769,7 @@ DESCRIPTION:A previously thought lost original version of Joe Dante's 1984
  of VHS tapes. This version features approximately 40 minutes of extra foot
  age that has never seen the light of day until now.
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261218
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -682,7 +782,7 @@ DESCRIPTION:A hard-partying New York City club promoter sees his whirlwind
  lifestyle upended by the arrival of the 10-year-old son he never knew he h
  ad.
 DTEND;VALUE=DATE:20261104
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261104
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -695,7 +795,7 @@ DESCRIPTION:A hard-partying New York City club promoter sees his whirlwind
  lifestyle upended by the arrival of the 10-year-old son he never knew he h
  ad.
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261224T030503Z
+DTSTAMP:20261225T030502Z
 DTSTART;VALUE=DATE:20261222
 SEQUENCE:0
 STATUS:CONFIRMED
