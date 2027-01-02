@@ -4,13 +4,58 @@ PRODID:-//radarr.video//Radarr//EN
 VERSION:2.0
 X-WR-CALNAME:Radarr Movies Calendar
 BEGIN:VEVENT
+CATEGORIES:Metro-Goldwyn-Mayer
+DESCRIPTION:Starship C57D travels to planet Altair 4 in search of the crew 
+ of spaceship "Bellerophon\," a scientific expedition that has been missing
+  for twenty years. They find themselves unwelcome by the expedition's lone
+  survivor and warned of destruction by an invisible force if they don't tu
+ rn back immediately.
+DTEND;VALUE=DATE:19560428
+DTSTAMP:20270102T030502Z
+DTSTART;VALUE=DATE:19560428
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Forbidden Planet (Theatrical Release)
+UID:Radarr_movie_1076_cinemas
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Metro-Goldwyn-Mayer
+DESCRIPTION:Starship C57D travels to planet Altair 4 in search of the crew 
+ of spaceship "Bellerophon\," a scientific expedition that has been missing
+  for twenty years. They find themselves unwelcome by the expedition's lone
+  survivor and warned of destruction by an invisible force if they don't tu
+ rn back immediately.
+DTEND;VALUE=DATE:20270107
+DTSTAMP:20270102T030502Z
+DTSTART;VALUE=DATE:20270107
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Forbidden Planet (Digital Release)
+UID:Radarr_movie_1076_digital
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Metro-Goldwyn-Mayer
+DESCRIPTION:Starship C57D travels to planet Altair 4 in search of the crew 
+ of spaceship "Bellerophon\," a scientific expedition that has been missing
+  for twenty years. They find themselves unwelcome by the expedition's lone
+  survivor and warned of destruction by an invisible force if they don't tu
+ rn back immediately.
+DTEND;VALUE=DATE:20000418
+DTSTAMP:20270102T030502Z
+DTSTART;VALUE=DATE:20000418
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Forbidden Planet (Physical Release)
+UID:Radarr_movie_1076_physical
+END:VEVENT
+BEGIN:VEVENT
 CATEGORIES:Arthur Freed Production
 DESCRIPTION:A home\, a motorcar\, servants\, the latest fashions: the most 
  eligible and most finicky bachelor in Paris offers them all to Gigi. But s
  he\, who's gone from girlish gawkishness to cultured glamour before our ey
  es\, yearns for that wonderful something money can't buy.
 DTEND;VALUE=DATE:19580515
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:19580515
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -24,7 +69,7 @@ DESCRIPTION:A home\, a motorcar\, servants\, the latest fashions: the most
  he\, who's gone from girlish gawkishness to cultured glamour before our ey
  es\, yearns for that wonderful something money can't buy.
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261230
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -38,7 +83,7 @@ DESCRIPTION:A dinosaur-and-lava-filled madcap adventure takes Manny\, Sid\,
  Scrat and the enormous Jurassic Scrat â and the rest of the herd to visi
  t never before-seen corners of the treacherous Lost World.
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270128
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -51,7 +96,7 @@ DESCRIPTION:24 years before The Hunger Games\, Haymitch Abernathy enters th
  e 50th Hunger Games\, also known as the Second Quarter Quell\, setting in 
  motion a rebellion that will change Panem forever.
 DTEND;VALUE=DATE:20261118
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261118
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -64,7 +109,7 @@ DESCRIPTION:24 years before The Hunger Games\, Haymitch Abernathy enters th
  e 50th Hunger Games\, also known as the Second Quarter Quell\, setting in 
  motion a rebellion that will change Panem forever.
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261228
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -80,7 +125,7 @@ DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
  s former selfâ¦ but also unexpectedly affects his grip on reality\, spira
  ling him down a destructive path of all-consuming revenge.
 DTEND;VALUE=DATE:20261021
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261021
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -96,7 +141,7 @@ DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
  s former selfâ¦ but also unexpectedly affects his grip on reality\, spira
  ling him down a destructive path of all-consuming revenge.
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261208
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -112,7 +157,7 @@ DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
  s former selfâ¦ but also unexpectedly affects his grip on reality\, spira
  ling him down a destructive path of all-consuming revenge.
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270112
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -125,7 +170,7 @@ DESCRIPTION:In 1974 LA suburbs\, a single mom faces violent attacks by an i
  nvisible entity. When no one believes her\, she seeks help from paranormal
   investigators\, sparking a notorious documented supernatural case.
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270128
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -140,7 +185,7 @@ DESCRIPTION:A small woodland creature and a majestic bird\, two natural swo
  reatâone that could endanger not only their species\, but the entire val
  ley they call home.
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270121
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -155,7 +200,7 @@ DESCRIPTION:A small woodland creature and a majestic bird\, two natural swo
  reatâone that could endanger not only their species\, but the entire val
  ley they call home.
 DTEND;VALUE=DATE:20260430
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20260430
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -169,7 +214,7 @@ DESCRIPTION:In the tense 72 hours before D-Day\, and the fate of the free w
  es Stagg face an impossible choiceâlaunch the largest and most dangerous
   seaborne invasion in history or risk losing the war altogether.
 DTEND;VALUE=DATE:20260528
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20260528
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -183,7 +228,7 @@ DESCRIPTION:In the tense 72 hours before D-Day\, and the fate of the free w
  es Stagg face an impossible choiceâlaunch the largest and most dangerous
   seaborne invasion in history or risk losing the war altogether.
 DTEND;VALUE=DATE:20260616
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20260616
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -197,7 +242,7 @@ DESCRIPTION:In the tense 72 hours before D-Day\, and the fate of the free w
  es Stagg face an impossible choiceâlaunch the largest and most dangerous
   seaborne invasion in history or risk losing the war altogether.
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270109
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -209,7 +254,7 @@ CATEGORIES:Constantin Film
 DESCRIPTION:Medical courier Bryan unwittingly finds himself fighting for su
  rvival as one fateful\, horrifying night collapses around him in chaos.
 DTEND;VALUE=DATE:20260916
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20260916
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -221,7 +266,7 @@ CATEGORIES:Constantin Film
 DESCRIPTION:Medical courier Bryan unwittingly finds himself fighting for su
  rvival as one fateful\, horrifying night collapses around him in chaos.
 DTEND;VALUE=DATE:20261103
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261103
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -233,7 +278,7 @@ CATEGORIES:Constantin Film
 DESCRIPTION:Medical courier Bryan unwittingly finds himself fighting for su
  rvival as one fateful\, horrifying night collapses around him in chaos.
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261228
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -247,7 +292,7 @@ DESCRIPTION:After a harrowing plane crash\, Special Forces officer James Be
  skan wilderness. Together\, they are forced into a brutal fight for surviv
  al against the elements.
 DTEND;VALUE=DATE:20260923
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20260923
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -261,7 +306,7 @@ DESCRIPTION:After a harrowing plane crash\, Special Forces officer James Be
  skan wilderness. Together\, they are forced into a brutal fight for surviv
  al against the elements.
 DTEND;VALUE=DATE:20261110
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261110
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -275,7 +320,7 @@ DESCRIPTION:After a harrowing plane crash\, Special Forces officer James Be
  skan wilderness. Together\, they are forced into a brutal fight for surviv
  al against the elements.
 DTEND;VALUE=DATE:20270127
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270127
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -288,7 +333,7 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic mission
   to prove he is humanity's savior before the disaster he's unleashed destr
  oys everything.
 DTEND;VALUE=DATE:20260930
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20260930
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -301,7 +346,7 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic mission
   to prove he is humanity's savior before the disaster he's unleashed destr
  oys everything.
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261228
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -314,7 +359,7 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic mission
   to prove he is humanity's savior before the disaster he's unleashed destr
  oys everything.
 DTEND;VALUE=DATE:20270413
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270413
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -328,7 +373,7 @@ DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
  rney that ends up blowing the whistle on the social network's most guarded
   secrets.
 DTEND;VALUE=DATE:20261007
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261007
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -342,7 +387,7 @@ DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
  rney that ends up blowing the whistle on the social network's most guarded
   secrets.
 DTEND;VALUE=DATE:20261124
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261124
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -356,7 +401,7 @@ DESCRIPTION:Frances Haugen\, a young Facebook engineer\, enlists the help o
  rney that ends up blowing the whistle on the social network's most guarded
   secrets.
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270121
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -370,7 +415,7 @@ DESCRIPTION:Prue and her classmate Curtis are drawn into a magical forest f
   as they embark on a desperate quest to rescue Prue's abducted baby brothe
  r from a murder of crows led by a mysterious woman named Alexandra.
 DTEND;VALUE=DATE:20261022
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261022
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -384,7 +429,7 @@ DESCRIPTION:Prue and her classmate Curtis are drawn into a magical forest f
   as they embark on a desperate quest to rescue Prue's abducted baby brothe
  r from a murder of crows led by a mysterious woman named Alexandra.
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261208
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -398,7 +443,7 @@ DESCRIPTION:Prue and her classmate Curtis are drawn into a magical forest f
   as they embark on a desperate quest to rescue Prue's abducted baby brothe
  r from a murder of crows led by a mysterious woman named Alexandra.
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270112
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -411,7 +456,7 @@ DESCRIPTION:In 2006\, To Catch a Predator host Chris Hansen sets out to mak
  e television history. When a high stakes operation goes fatally wrong\, hi
  s veneered dream of fame curdles into a nightmare of performative justice.
 DTEND;VALUE=DATE:20260923
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20260923
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -424,7 +469,7 @@ DESCRIPTION:In 2006\, To Catch a Predator host Chris Hansen sets out to mak
  e television history. When a high stakes operation goes fatally wrong\, hi
  s veneered dream of fame curdles into a nightmare of performative justice.
 DTEND;VALUE=DATE:20261103
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261103
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -437,7 +482,7 @@ DESCRIPTION:In 2006\, To Catch a Predator host Chris Hansen sets out to mak
  e television history. When a high stakes operation goes fatally wrong\, hi
  s veneered dream of fame curdles into a nightmare of performative justice.
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270126
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -451,7 +496,7 @@ DESCRIPTION:An elderly miser embarks on a supernatural journey after visits
  s Past\, Present\, and Yet to Come force him to confront his past and figh
  t for a second chance at happiness.
 DTEND;VALUE=DATE:20261111
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261111
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -465,7 +510,7 @@ DESCRIPTION:An elderly miser embarks on a supernatural journey after visits
  s Past\, Present\, and Yet to Come force him to confront his past and figh
  t for a second chance at happiness.
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261228
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -481,7 +526,7 @@ DESCRIPTION:Shortly before the 1973 Chilean coup\, CIA agents Chris and Lee
  ith a pair of rebellious students threatens to send everyoneâs trip to t
  his remote paradise sideways.
 DTEND;VALUE=DATE:20261104
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261104
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -497,7 +542,7 @@ DESCRIPTION:Shortly before the 1973 Chilean coup\, CIA agents Chris and Lee
  ith a pair of rebellious students threatens to send everyoneâs trip to t
  his remote paradise sideways.
 DTEND;VALUE=DATE:20270105
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270105
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -512,7 +557,7 @@ DESCRIPTION:Henry\, son of Greg and Pam Focker\, aims to marry Olivia\, a s
  \, and her unprecedented rise into his Circle of Trust sparks chaos in the
   family before Jack's 80th birthday party.
 DTEND;VALUE=DATE:20261125
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261125
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -527,7 +572,7 @@ DESCRIPTION:Henry\, son of Greg and Pam Focker\, aims to marry Olivia\, a s
  \, and her unprecedented rise into his Circle of Trust sparks chaos in the
   family before Jack's 80th birthday party.
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -540,7 +585,7 @@ DESCRIPTION:Young Bela forms a relationship with a sinister entity in her h
  ome that looks uncannily like her own mother\, drawing her into a terrifyi
  ng and increasingly dark world.
 DTEND;VALUE=DATE:20261007
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261007
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -553,7 +598,7 @@ DESCRIPTION:Young Bela forms a relationship with a sinister entity in her h
  ome that looks uncannily like her own mother\, drawing her into a terrifyi
  ng and increasingly dark world.
 DTEND;VALUE=DATE:20261110
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261110
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -566,7 +611,7 @@ DESCRIPTION:Young Bela forms a relationship with a sinister entity in her h
  ome that looks uncannily like her own mother\, drawing her into a terrifyi
  ng and increasingly dark world.
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -581,7 +626,7 @@ DESCRIPTION:A crew of social media-savvy bank robbers broadcasts their dari
  he unlikely duo closing in\, the crime ring pushes past their limits\, put
  ting everything on the line for their most ambitious heist yet.
 DTEND;VALUE=DATE:20261111
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261111
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -596,7 +641,7 @@ DESCRIPTION:A crew of social media-savvy bank robbers broadcasts their dari
  he unlikely duo closing in\, the crime ring pushes past their limits\, put
  ting everything on the line for their most ambitious heist yet.
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261208
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -611,7 +656,7 @@ DESCRIPTION:A crew of social media-savvy bank robbers broadcasts their dari
  he unlikely duo closing in\, the crime ring pushes past their limits\, put
  ting everything on the line for their most ambitious heist yet.
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270126
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -628,7 +673,7 @@ DESCRIPTION:Gypo Nolan is a former Irish Republican Army man who drowns his
  for the States\, but can he escape the overwhelming guilt he feels for bet
  raying his buddy?
 DTEND;VALUE=DATE:19350509
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:19350509
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -645,7 +690,7 @@ DESCRIPTION:Gypo Nolan is a former Irish Republican Army man who drowns his
  for the States\, but can he escape the overwhelming guilt he feels for bet
  raying his buddy?
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -659,7 +704,7 @@ DESCRIPTION:A series of loosely connected skits that spoof news programs\,
  n films\, spy films\, mafia films\, and the fear that somebody is watching
   you on the other side of the TV.
 DTEND;VALUE=DATE:19770810
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:19770810
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -673,7 +718,7 @@ DESCRIPTION:A series of loosely connected skits that spoof news programs\,
  n films\, spy films\, mafia films\, and the fear that somebody is watching
   you on the other side of the TV.
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261226
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -688,7 +733,7 @@ DESCRIPTION:Following the death of his father\, Jay Gardiner goes diving of
   hour of oxygen left\, Jay comes to realize that the hard-earned lessons h
  is father imparted may be the key to his escape.
 DTEND;VALUE=DATE:20261014
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261014
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -703,7 +748,7 @@ DESCRIPTION:Following the death of his father\, Jay Gardiner goes diving of
   hour of oxygen left\, Jay comes to realize that the hard-earned lessons h
  is father imparted may be the key to his escape.
 DTEND;VALUE=DATE:20261201
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261201
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -718,12 +763,44 @@ DESCRIPTION:Following the death of his father\, Jay Gardiner goes diving of
   hour of oxygen left\, Jay comes to realize that the hard-earned lessons h
  is father imparted may be the key to his escape.
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20270112
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:Whalefall (Physical Release)
 UID:Radarr_movie_14128_physical
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:87North Productions
+DESCRIPTION:When Santa forgets the true meaning of Christmas\, he finds him
+ self in the heart of a lively mall community in desperate need of his help
+ . Sapped of his magic\, heâll need another way to take on the goons thre
+ atening the mall\, and time is running out. Santa has to rediscover his fa
+ ith in goodness and call in some last-minute reinforcements from the one p
+ erson no baddie wants to tangle with: Mrs. Claus.
+DTEND;VALUE=DATE:20261202
+DTSTAMP:20270102T030502Z
+DTSTART;VALUE=DATE:20261202
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Violent Night 2 (Theatrical Release)
+UID:Radarr_movie_7972_cinemas
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:87North Productions
+DESCRIPTION:When Santa forgets the true meaning of Christmas\, he finds him
+ self in the heart of a lively mall community in desperate need of his help
+ . Sapped of his magic\, heâll need another way to take on the goons thre
+ atening the mall\, and time is running out. Santa has to rediscover his fa
+ ith in goodness and call in some last-minute reinforcements from the one p
+ erson no baddie wants to tangle with: Mrs. Claus.
+DTEND;VALUE=DATE:20270105
+DTSTAMP:20270102T030502Z
+DTSTART;VALUE=DATE:20270105
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Violent Night 2 (Digital Release)
+UID:Radarr_movie_7972_digital
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Columbia Pictures
@@ -736,7 +813,7 @@ DESCRIPTION:Henry âFitzâ Fitzgerald has spent years living quietly off
  of justice\, Fitz wages a one-man war against an enemy that never saw him 
  coming.
 DTEND;VALUE=DATE:20261104
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261104
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -754,7 +831,7 @@ DESCRIPTION:Henry âFitzâ Fitzgerald has spent years living quietly off
  of justice\, Fitz wages a one-man war against an enemy that never saw him 
  coming.
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20270101T030502Z
+DTSTAMP:20270102T030502Z
 DTSTART;VALUE=DATE:20261226
 SEQUENCE:0
 STATUS:CONFIRMED
